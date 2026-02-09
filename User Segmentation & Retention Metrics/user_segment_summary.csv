@@ -1,0 +1,4 @@
+cluster,segment_name,customers,avg_recency,avg_frequency,avg_monetary
+2,Regular Customers,5329,461.88309251266656,1.0,238.3109984611028
+1,Regular Customers,12253,282.6583693789276,1.0,95.00209717083239
+0,At-Risk Customers,12418,630.3763891125785,1.0,93.59410339112796
